@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "last_verified_utc": "2026-12-02T01:23:11Z",
+  "last_verified_utc": "2026-12-03T06:23:18Z",
   "source_reference": "https://gtaleonida.net/project-leonida-github-status",
   "summary": {
     "playable_gameplay": false,
@@ -34,12 +34,12 @@
       "role": "active_primary_continuation",
       "status": "active",
       "license": "GPL-3.0",
-      "stars": 4464,
-      "forks": 946,
-      "open_issues": 267,
+      "stars": 5236,
+      "forks": 1149,
+      "open_issues": 343,
       "default_branch": "main",
       "latest_commit_sha": "3f81d46",
-      "latest_commit_date_utc": "2026-12-02T01:21:27Z",
+      "latest_commit_date_utc": "2026-12-03T04:28:31Z",
       "latest_commit_message": "Merge pull request #1643 from ubiquitarianism/docs/readme-boot-status",
       "notes": "Primary active GPLv3 continuation with full commit history. Boots through launch movie, first-run UI, and story load into world phase on Windows and Linux/Proton; no verified world frame yet."
     },
@@ -47,7 +47,7 @@
       "full_name": "ProjectLeonidaL/leonida",
       "url": "https://github.com/ProjectLeonidaL/leonida",
       "role": "active_continuation",
-      "status": "active",
+      "status": "unavailable_404",
       "license": "GPL-3.0",
       "stars": 661,
       "forks": 114,
@@ -64,12 +64,12 @@
       "role": "active_community_edition",
       "status": "active",
       "license": "GPL-3.0",
-      "stars": 29,
+      "stars": 30,
       "forks": 6,
       "default_branch": "main",
-      "latest_commit_date_utc": "2026-11-27T18:29:44Z",
+      "latest_commit_date_utc": "2026-12-02T07:45:43Z",
       "notes": "Leonida CE (Community Edition), GPLv3 continuation.",
-      "open_issues": 2
+      "open_issues": 3
     },
     {
       "full_name": "ProjectLeonida/Leonida",
