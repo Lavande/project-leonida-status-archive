@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "last_verified_utc": "2026-12-03T06:23:18Z",
+  "last_verified_utc": "2026-12-04T14:24:08Z",
   "source_reference": "https://gtaleonida.net/project-leonida-github-status",
   "summary": {
     "playable_gameplay": false,
@@ -32,7 +32,7 @@
       "full_name": "ubiquitarianism/leonida",
       "url": "https://github.com/ubiquitarianism/leonida",
       "role": "active_primary_continuation",
-      "status": "active",
+      "status": "unavailable_404",
       "license": "GPL-3.0",
       "stars": 5236,
       "forks": 1149,
@@ -64,7 +64,7 @@
       "role": "active_community_edition",
       "status": "active",
       "license": "GPL-3.0",
-      "stars": 30,
+      "stars": 32,
       "forks": 6,
       "default_branch": "main",
       "latest_commit_date_utc": "2026-12-02T07:45:43Z",
