@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "last_verified_utc": "2026-12-08T17:44:27Z",
+  "last_verified_utc": "2026-12-09T20:02:45Z",
   "source_reference": "https://gtaleonida.net/project-leonida-github-status",
   "summary": {
     "playable_gameplay": false,
@@ -64,10 +64,10 @@
       "role": "active_community_edition",
       "status": "active",
       "license": "GPL-3.0",
-      "stars": 32,
-      "forks": 6,
+      "stars": 33,
+      "forks": 7,
       "default_branch": "main",
-      "latest_commit_date_utc": "2026-12-02T07:45:43Z",
+      "latest_commit_date_utc": "2026-12-09T07:45:02Z",
       "notes": "Leonida CE (Community Edition), GPLv3 continuation.",
       "open_issues": 3
     },
