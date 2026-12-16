@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "last_verified_utc": "2026-12-16T01:57:07Z",
+  "last_verified_utc": "2026-12-16T16:45:56Z",
   "source_reference": "https://gtaleonida.net/project-leonida-github-status",
   "summary": {
     "playable_gameplay": false,
@@ -65,7 +65,7 @@
       "status": "active",
       "license": "GPL-3.0",
       "stars": 32,
-      "forks": 7,
+      "forks": 6,
       "default_branch": "main",
       "latest_commit_date_utc": "2026-12-09T07:45:02Z",
       "notes": "Leonida CE (Community Edition), GPLv3 continuation.",
